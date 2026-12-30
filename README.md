@@ -4,7 +4,7 @@ I build practical, privacy-first web tools to make travel easier and help travel
 
 ---
 
-### 🌍 Featured Project: Travel Timeline Journal
+### <img src="logo.svg" alt="Rovelog logo" width="28" height="28" align="top"> Featured Project: Rovelog
 
 [![Live Site](https://img.shields.io/badge/Live%20Site-2EA44F?style=flat-square&logo=googleearth&logoColor=white)](https://sites.google.com/view/sharetraveljournal)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
