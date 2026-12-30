@@ -1,45 +1,32 @@
-# 🌍 Travel Timeline Journal
+# Hi, I'm Surya Dagar 👋
 
-**Turn any location input into shareable travel recap videos, exact-coordinate PDFs, and Google Maps navigation links—100% browser-based and privacy-first.**
-
-[![Live Site](https://img.shields.io/badge/Live%20Site-Share%20Travel%20Journal-2ea44f?style=for-the-badge)](https://sites.google.com/view/sharetraveljournal)
-![Privacy](https://img.shields.io/badge/Privacy-100%25%20Local-blue?style=for-the-badge)
-![OpenStreetMap](https://img.shields.io/badge/Maps-OpenStreetMap-7EBC6F?style=for-the-badge&logo=openstreetmap&logoColor=white)
-
-Travel Timeline Journal is a lightweight web tool built to make travel easier and help you turn any journey into shareable visual stories and practical route guides.
+I build practical, privacy-first web tools to make travel easier and help travelers turn their journeys into shareable stories.
 
 ---
 
-## ✨ Features
+### 🌍 Featured Project: Travel Timeline Journal
 
-* **Flexible Location Input:** Generate animated travel recaps from any location input—no platform lock-in required.
-* **Share-Ready Video Exports:** Render smooth travel recap videos in **9:16** (vertical) or **16:9** (landscape) aspect ratios with live distance counters and trip summaries.
-* **Shareable PDF Journals:** Export a clean, shareable PDF itinerary complete with **exact coordinates** for every stop.
-* **One-Click Navigation Links:** Automatically includes **shareable Google Maps navigation links** so friends, family, or fellow travelers can follow your exact route.
-* **100% Privacy-First:** Everything runs locally in your browser—your location data is never uploaded to any server.
-* **Modern Glass UI:** Switch effortlessly between **Light Mode** and **Dark Mode** on clean OpenStreetMap visuals.
+[![Live Site](https://img.shields.io/badge/Live%20Site-2EA44F?style=flat-square&logo=googleearth&logoColor=white)](https://sites.google.com/view/sharetraveljournal)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![OpenStreetMap](https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white)
+![Privacy](https://img.shields.io/badge/Privacy-4F46E5?style=flat-square&logo=letsencrypt&logoColor=white)
 
----
-
-## 🚀 How to Use
-
-1. Visit **[Share Travel Journal](https://sites.google.com/view/sharetraveljournal)**.
-2. Enter or upload your travel locations.
-3. Customize your view, theme (Light/Dark), and aspect ratio (`9:16` or `16:9`).
-4. Preview your animated route and export your **video**, **shareable PDF with exact coordinates**, or **Google Maps navigation link**.
+A browser-based travel tool that turns **any location input** into visual recaps and practical route guides.
+- **Share-Ready Videos:** Generate smooth travel recap videos on OpenStreetMap with live trip stats and summaries.
+- **Shareable Journals:** Export clean documented itineraries complete with **exact coordinates** for every stop.
+- **One-Click Navigation:** Includes **shareable Google Maps navigation links** so anyone can follow your exact route.
+- **Privacy-First:** Runs locally in your browser—your location data stays yours.
+- **Glass UI:** Built with clean Light & Dark themes for clarity and speed.
 
 ---
 
-## 🛠️ Built With
-
-* **HTML5 / CSS3** — Responsive glassmorphic interface
-* **JavaScript** — Local route processing, canvas animation, video & PDF export
-* **OpenStreetMap** — Free, open-source map imagery
+### 📸 Beyond Code
+When I'm not building travel tools or coordinating expeditions, I'm usually out on mountain routes, capturing wildlife & planning overland road trips.
 
 ---
 
-## 👨‍💻 Author
-
-**Surya Dagar**
-* **Website:** [Share Travel Journal](https://sites.google.com/view/sharetraveljournal)
-* **Instagram:** [@surya.dagar](https://instagram.com/surya.dagar)
+### 📫 Connect With Me
+- **Website:** [Share Travel Journal](https://sites.google.com/view/sharetraveljournal)
+- **Instagram:** [@surya.dagar](https://instagram.com/surya.dagar)
