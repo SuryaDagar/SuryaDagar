@@ -30,4 +30,3 @@ When I'm not building travel tools or planning expeditions, I'm usually out on m
 - **Website:** [Share Travel Journal](https://sites.google.com/view/sharetraveljournal)
 - **Instagram:** [@surya.dagar](https://instagram.com/surya.dagar)
 - **LinkedIn:** [Add your LinkedIn URL here]
--
