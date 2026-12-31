@@ -28,5 +28,5 @@ When I'm not building travel tools or coordinating expeditions, I'm usually out 
 ---
 
 ### 📫 Connect With Me
-- **Website:** [RovLog](https://suryadagar.github.io/rovelog/)
+- **Website:** [RoveLog](https://suryadagar.github.io/rovelog/)
 - **Instagram:** [@surya.dagar](https://instagram.com/surya.dagar)
